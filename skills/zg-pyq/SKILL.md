@@ -1,49 +1,35 @@
 ---
-
 name: zg-pyq
-
-description: >
-  【军工航空朋友圈营销文案-中工集团 / zg-pyq】为军工航空技术培训与军工方向就业的招生方写微信朋友圈转化文案。
-  立场是招生方与培训方，素材只是钩子；输出可直接复制发布的 1–3 条文案，已排版（分段、emoji、话题标签）。
-  六类转化：现场 M1、政策 M2、名额 M3、去向 M4、观点 M5、节点 M6，按素材自动路由。
-  允许承诺、限量催单、emoji 与标签；唯一不可关闭的硬红线＝禁涉密与他人隐私。
-  触发：朋友圈文案、招生文案、报名文案、配图文案、军工朋友圈、给这张图配文。
-license: MIT
-
-version: "2.1.1"
-
 display_name: 军工航空朋友圈营销文案-中工集团
-
 display_name_en: Military Aviation WeChat Moments Marketing Copy - Zhonggong Group
-
+description: >
+  【军工航空朋友圈营销文案-中工集团 / zg-pyq】为军工航空技术培训与军工方向就业的招生方写微信朋友圈转化文案。 立场是招生方与培训方，素材只是钩子；输出可直接复制发布的 1–3 条文案，已排版（分段、emoji、话题标签）。 六类转化：现场 M1、政策 M2、名额 M3、去向 M4、观点 M5、节点 M6，按素材自动路由。 允许承诺、限量催单、emoji 与标签；唯一不可关闭的硬红线＝禁涉密与他人隐私。 触发：朋友圈文案、招生文案、报名文案、配图文案、军工朋友圈、给这张图配文。
+  
 description_zh: >
-
+  
   为军工航空技术培训与军工方向就业的招生方，生成可直接复制发布的微信朋友圈转化文案。
-
   立场是招生方与培训方，素材只作钩子；输出含钩子、事实、价值、行动四段，覆盖现场、政策、
-
   名额、去向、观点、节点六类转化，允许承诺、限量催单、emoji 与话题标签；唯一不可关闭的
-
   硬红线是禁止涉密内容与泄露他人隐私。
-
+  
 description_en: >
-
+  
   Generates ready-to-post WeChat Moments marketing copy for recruiters and training providers
-
   in military-aviation and veteran-employment. Adopts the seller's voice, treats materials as
-
   hooks, and outputs hook-fact-value-action copy across six conversion types (on-site, policy,
-
   quota, outcomes, opinion, occasion). Promises, scarcity, emoji and hashtags are allowed; the
-
   only hard red line is no classified content and no disclosure of others' private information.
-
-metadata:
-
-  display_name: 军工航空朋友圈营销文案-中工集团
-
-  version: "2.1.1"
-
+  
+examples_zh:
+- "给这张学员报到的照片配一条朋友圈文案"
+- "把这段政策通知写成一条招生朋友圈"
+- "这批名额到了，发一条带紧迫感的朋友圈"
+examples_en:
+- "Write a Moments post for this student check-in photo"
+- "Turn this policy notice into a recruitment Moments post"
+- "Announce this batch of openings with a sense of urgency"
+version: "2.1.1"
+author: "中工集团"
 ---
 
 
